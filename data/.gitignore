@@ -1,0 +1,11 @@
+# Never commit real participant data
+*.csv
+*.tsv
+*.xlsx
+*.nii
+*.nii.gz
+
+# Except the synthetic generator and its readme
+!synthetic/make_synthetic.py
+!synthetic/.gitkeep
+!README.md

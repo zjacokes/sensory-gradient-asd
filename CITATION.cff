@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the following paper."
+title: "sensory-gradient-asd"
+authors:
+  - family-names: "Jacokes"
+    given-names: "Zachary"
+    orcid: "https://orcid.org/0009-0007-9725-1816"
+repository-code: "https://github.com/zjacokes/sensory-gradient-asd"
+license: MIT
+version: "0.1.0"
+date-released: "2026-04-29"
+preferred-citation:
+  type: article
+  title: "Autism Sensory Profiles Predict Stimulus-Evoked Insula Connectivity"
+  authors:
+    - family-names: "Jacokes"
+      given-names: "Zachary"
+    - family-names: "Beeler-Duden"
+      given-names: "Stefen"
+    - family-names: "Lawson"
+      given-names: "Sophie"
+    - family-names: "Eilbott"
+      given-names: "Jeffrey"
+    - family-names: "Van Horn"
+      given-names: "John Darrell"
+    - family-names: "Pelphrey"
+      given-names: "Kevin"
+    - name: "The GENDAAR Research Consortium"
+  journal: medRxiv
+  year: 2026
+  doi: "PLACEHOLDER"
+  url: "https://doi.org/PLACEHOLDER"
