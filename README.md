@@ -1,7 +1,7 @@
 # sensory-gradient-asd
 
 **Code and methodology for "Autism Sensory Profiles Predict Stimulus-Evoked Insula Connectivity"**
-(medRxiv, 2026 — DOI: *[PLACEHOLDER — will update on assignment]*)
+(medRxiv, 2026 — DOI: *https://doi.org/10.64898/2026.04.29.26352062*)
 
 [![CI](https://github.com/zjacokes/sensory-gradient-asd/actions/workflows/ci.yml/badge.svg)](https://github.com/zjacokes/sensory-gradient-asd/actions)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
@@ -32,7 +32,7 @@ To determine whether this gradient had neurobiological relevance, we used voxel-
 ## TL;DR for methodologists
 
 - K-means and spectral clustering failed to produce separable and/or stable subtypes across all k ∈ {2,…,8}, both feature levels (items, quadrants), and both diagnostic groups. Silhouette ≤ 0.10 (k-means) and cross-validated ARI ≤ 0.34 (spectral) throughout.
-- Spectral embedding revealed a dominant first eigenvector accounting for the leading dimension of Sensory Profile variation in ASD, stable across kNN ∈ {5, 8, 10, 12, 15} (Pearson r > 0.95; Table 3).
+- Spectral embedding revealed a dominant first eigenvector accounting for the leading dimension of Sensory Profile variation in ASD, stable across k ∈ {5, 8, 10, 12, 15} (Pearson r > 0.95; Table 3).
 - The first eigenvector predicted insula–sensorimotor decoupling during biological motion perception (dAI: q = 0.009, PI: q = 0.049), with a significant sex-moderated interaction, and no effect at rest (q ≈ 1.0).
 
 ---
@@ -262,7 +262,7 @@ If you use this code or methodology, please cite:
              {The GENDAAR Research Consortium}},
   journal = {medRxiv},
   year    = {2026},
-  doi     = {PLACEHOLDER}
+  doi     = {https://doi.org/10.64898/2026.04.29.26352062}
 }
 ```
 

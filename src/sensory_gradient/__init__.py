@@ -4,7 +4,7 @@ sensory-gradient-asd
 Python package for the sensory gradient analysis pipeline described in:
 
     "Autism Sensory Profiles Predict Stimulus-Evoked Insula Connectivity"
-    (medRxiv, 2026) — https://doi.org/[PLACEHOLDER]
+    (medRxiv, 2026) — https://doi.org/10.64898/2026.04.29.26352062
 
 Sub-modules
 -----------

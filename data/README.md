@@ -34,7 +34,7 @@ in non-ASD participants (paper Figure 2, bottom row).
 
 The real Sensory Profile data are shared publicly at the NIMH Data Archive (NDA).
 
-[Access the Wave 1 data](https://nda.nih.gov/edit_collection.html?id=2021)
+[Access the Wave 1 data](https://nda.nih.gov/edit_collection.html?id=2021) & 
 [Access the Wave 2 data](https://nda.nih.gov/edit_collection.html?id=2804)
 
 Column naming convention for real data:
