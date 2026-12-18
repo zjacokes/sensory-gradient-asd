@@ -46,7 +46,7 @@ Connectivity ~ ASD_Eig1_Severity * sex + age + gca + mean_fd + pds_resid + (1 | 
 
 | Step | Entry point |
 | --- | --- |
-| Prepare the participant table | `scripts/04_export_for_3dlmer.py` |
+| Prepare the participant table | `build_datatable()` in [`lmer_export.py`](src/sensory_gradient/lmer_export.py) |
 | Fit voxelwise mixed models | `afni/run_3dLMEr_analysis_biopoint_eigen1.sh` |
 | Inspect leave-one-out estimates and Cook’s distance | `scripts/05_postprocess_lmer.py` |
 
@@ -56,4 +56,4 @@ The ACE GENDAAR consortium collected the study data. See the NIMH Data Archive c
 
 If you use this work, please cite [Jacokes et al. (2026)](https://doi.org/10.64898/2026.04.29.26352062). Citation metadata is in [CITATION.cff](CITATION.cff).
 
-Code is licensed under MIT. Documentation and figures are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+Code is licensed under [MIT](LICENSE). Documentation and figures are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).

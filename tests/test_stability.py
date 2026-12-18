@@ -27,6 +27,17 @@ from sensory_gradient.stability import (
 # Fixtures
 # ---------------------------------------------------------------------------
 
+@pytest.fixture(autouse=True)
+def fixed_global_seed():
+    """Make each test give the same result on every run.
+
+    Some inner clusterings in stability.py are deliberately left unseeded, so they
+    draw on NumPy's global random state. Without this, a test on the edge can pass
+    on one run and fail on the next.
+    """
+    np.random.seed(0)
+
+
 @pytest.fixture(scope="module")
 def clustered_data():
     """Well-separated 2-cluster data: should give high ARI."""
@@ -94,8 +105,10 @@ class TestHungarianRefit:
 
     def test_spectral_on_clustered_data(self, clustered_data):
         mu, sd = stability_ari_hungarian_refit(
-            clustered_data, method="spectral", k=2, knn=5, n_splits=20, seed=0
+            clustered_data, method="spectral", k=2, knn=15, n_splits=20, seed=0
         )
+        # With knn=5, the 20-point test sets split into disconnected pieces, so the
+        # spectral labels are close to arbitrary. knn=15 keeps each graph connected.
         assert mu > 0.0  # positive ARI on clearly clustered data
 
     def test_returns_valid_range(self, clustered_data):
