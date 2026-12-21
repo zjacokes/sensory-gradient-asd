@@ -160,8 +160,8 @@ non-ASD), the stability ARI was uniformly low (mean ARI ≤ 0.34 for spectral;
 Table 2 in the paper). This was true under all three estimators, including
 Hungarian refit and the KNN bridge.
 
-This is the critical point: the low ARI is not a consequence of the choice of
-stability estimator. It is a property of the data. The sensory data do not
+This is the critical point: the low ARI is more a property of the data than 
+a consequence of the choice of stability estimator. The sensory data do not
 form stable clusters under any methodologically reasonable definition of
 stability, because the underlying geometry is continuous rather than discrete.
 The stability analysis was therefore interpretively decisive rather than
@@ -197,11 +197,9 @@ comparison of all three methods on synthetic data. The key finding is:
 - For **continuous manifold data** (the setting found in real sensory data),
   all three methods produce low ARI (< 0.35) at k = 2–8, confirming that the
   instability conclusion is robust to the choice of extension method.
-- The KNN bridge tends to be slightly **more conservative** (lower ARI) than
-  the Nyström extension on clustered data, because independently re-clustering
-  the test set introduces additional sampling variance. This conservatism is a
-  feature, not a bug: it sets a higher bar for what counts as a "stable"
-  solution.
+- All three approaches produced low agreement across resamples. These results 
+  suggest that the instability of the clustering solutions is unlikely to be 
+  explained solely by our choice of out-of-sample extension.
 
 ---
 
